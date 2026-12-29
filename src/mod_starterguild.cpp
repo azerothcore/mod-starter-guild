@@ -1,4 +1,5 @@
 #include "mod_starterguild.h"
+#include "Config.h"
 #include "GuildMgr.h"
 #include "Log.h"
 #include <fmt/format.h>
